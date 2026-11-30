@@ -17,7 +17,7 @@ addLayer("T", {
     baseResource: "points", // Name of resource prestige is based on
     baseAmount() {return player.points}, // Get the current amount of baseResource
     type: "costum", // normal: cost to gain currency depends on amount gained. static: cost depends on how much you already have
-    exponent: 0.5, // Prestige currency exponent
+    exponent: 50.60, // Prestige currency exponent
     gainMult() { // Calculate the multiplier for main currency from bonuses
         mult = new Decimal(1)
         return mult
@@ -195,7 +195,7 @@ addLayer("T", {
                 return a
             },
             unlocked(){return player.T.total.gte(1)},
-            effect(){a=player.T.total.add(1).pow(0.5).times(player.T.total.add(1).log(10).add(1))
+            effect(){a=player.T.total.add(10).pow(10).times(player.T.total.add(10).log(0.5).add(100))
                 b=n(0.5)
                 if(hasUpgrade('Q',11)&&!inChallenge('MT',13)) {b=b.add(0.25)
                     if(getClickableState('Q',11)==1) b=b.add(0.125)
